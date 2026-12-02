@@ -6571,6 +6571,7 @@ DOMAIN-SUFFIX,vklive.app
 DOMAIN-SUFFIX,vkvideo.ru
 DOMAIN-SUFFIX,vkworkspace.kz
 DOMAIN-SUFFIX,yclients.com
+DOMAIN-SUFFIX,yclients.ru
 
 # IDN ccTLD
 DOMAIN-SUFFIX,xn--80asgb.xn--p1ai    #майл.рф
@@ -7366,6 +7367,16 @@ DOMAIN-SUFFIX,m.me
 DOMAIN-SUFFIX,messenger.com
 DOMAIN-SUFFIX,nbabot.net
 #end include:messenger
+#include:meta-ai
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN-SUFFIX,aidemos.meta.com
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,vibes.ai
+#end include:meta-ai
 #include:oculus
 DOMAIN-SUFFIX,binoculus.com
 DOMAIN-SUFFIX,buyoculus.com
@@ -7408,12 +7419,7 @@ DOMAIN-SUFFIX,whatsappbrand.com
 #end include:whatsapp
 
 DOMAIN-SUFFIX,atmeta.com
-DOMAIN-SUFFIX,llama.com
-DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,meta.com
-DOMAIN-SUFFIX,metaaiusercontent.com
-DOMAIN-SUFFIX,metaaivm.com
-DOMAIN-SUFFIX,muse.ai
 #end include:meta
 #include:microsoft
 #include:azure
