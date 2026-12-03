@@ -1961,6 +1961,7 @@ DOMAIN-SUFFIX,alfabank.ru
 DOMAIN-SUFFIX,alfabank.st
 DOMAIN-SUFFIX,alfadirect.ru
 DOMAIN-SUFFIX,myapelsin.ru
+DOMAIN-SUFFIX,payzonaecom.com
 
 # Bank 131
 DOMAIN-SUFFIX,bank131.com
@@ -10915,12 +10916,6 @@ DOMAIN-SUFFIX,c-span.org
 DOMAIN-SUFFIX,c-spanvideo.org
 #end include:c-span
 #include:cbs
-# https://www.iana.org/domains/root/db/cbs.html
-# cbs (Revoked)
-
-# https://www.iana.org/domains/root/db/showtime.html
-# showtime (Revoked)
-
 DOMAIN-SUFFIX,cbs.com
 DOMAIN-SUFFIX,cbscorporation.com
 DOMAIN-SUFFIX,cbsi.com
@@ -12316,9 +12311,6 @@ DOMAIN-SUFFIX,skysportsracing.com
 DOMAIN-SUFFIX,cn-cdn1.skymansion.net
 #end include:sky
 #include:theguardian
-# All .theguardian domains
-# theguardian (never delegated)
-
 DOMAIN-SUFFIX,dev-guardianapis.com
 DOMAIN-SUFFIX,dev-theguardian.com
 DOMAIN-SUFFIX,gu-web.net
@@ -22764,9 +22756,6 @@ DOMAIN,yt3.googleusercontent.com
 DOMAIN-SUFFIX,ads.youtube.com
 #end include:youtube
 
-# All .and domains
-# and (TLD application withdrawn by Google)
-
 # All .chrome domains
 DOMAIN-SUFFIX,chrome
 
@@ -32017,12 +32006,6 @@ DOMAIN-SUFFIX,huanghuagang.org
 DOMAIN-SUFFIX,lavteam.org
 #end include:lavteam
 #include:mcdonalds
-# https://www.iana.org/domains/root/db/mcd.html
-# mcd (Revoked)
-
-# https://www.iana.org/domains/root/db/mcdonalds.html
-# mcdonalds (Revoked)
-
 # McDonald's Australia
 DOMAIN-SUFFIX,happymeal.com.au
 DOMAIN-SUFFIX,mcdelivery.com.au
