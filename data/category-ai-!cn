@@ -308,6 +308,7 @@ DOMAIN-SUFFIX,moonshot.ai
 
 # Qwen
 DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
 
 DOMAIN-SUFFIX,agentclientprotocol.com
