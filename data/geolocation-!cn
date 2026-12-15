@@ -362,6 +362,7 @@ DOMAIN-SUFFIX,syntx.ai
 DOMAIN-SUFFIX,talkai.info
 DOMAIN-SUFFIX,tapnow.ai
 DOMAIN-SUFFIX,tripo3d.ai
+DOMAIN-SUFFIX,undetectable.ai
 #end include:category-ai-!cn
 
 # Advertisement & Analytics
@@ -1977,6 +1978,7 @@ DOMAIN-SUFFIX,ysx-mm.com
 # Alfa-Bank
 DOMAIN-SUFFIX,alfa.me
 DOMAIN-SUFFIX,alfabank.ru
+DOMAIN-SUFFIX,alfabank.sale
 DOMAIN-SUFFIX,alfabank.st
 DOMAIN-SUFFIX,alfadirect.ru
 DOMAIN-SUFFIX,myapelsin.ru
@@ -2185,6 +2187,7 @@ DOMAIN-SUFFIX,t-investlab.ru
 DOMAIN-SUFFIX,t-j.ru
 DOMAIN-SUFFIX,t-ofp.ru
 DOMAIN-SUFFIX,t-pulse.ru
+DOMAIN-SUFFIX,t-static-wv.ru
 DOMAIN-SUFFIX,t-static.ru
 DOMAIN-SUFFIX,t-stekovka.ru
 DOMAIN-SUFFIX,t-tech.dev
@@ -2194,6 +2197,7 @@ DOMAIN-SUFFIX,t-technologies.ru
 DOMAIN-SUFFIX,t-tolk.ru
 DOMAIN-SUFFIX,t.finance
 DOMAIN-SUFFIX,tb-esim.ru
+DOMAIN-SUFFIX,tb.ru
 DOMAIN-SUFFIX,tbank-online.com
 DOMAIN-SUFFIX,tbank.ru
 DOMAIN-SUFFIX,tconf.ru
@@ -9399,6 +9403,7 @@ DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,wide-youtube.l.google.com
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube-ui.l.google.com
 DOMAIN-SUFFIX,youtube.ae
@@ -9568,6 +9573,7 @@ DOMAIN-SUFFIX,youtubekids.com
 DOMAIN-SUFFIX,youtubemobilesupport.com
 DOMAIN-SUFFIX,yt.be
 DOMAIN-SUFFIX,ytimg.com
+
 DOMAIN,yt3.googleusercontent.com
 
 # Ads/tracking
@@ -20644,7 +20650,7 @@ DOMAIN-SUFFIX,notionusercontent.com
 DOMAIN-SUFFIX,okaapps.com
 
 # CN part of okaapps
-DOMAIN-WILDCARD,*zh.okaapps.com
+DOMAIN-SUFFIX,zh.okaapps.com
 #end include:okaapps
 #include:opencollective
 DOMAIN-SUFFIX,opencollective.com
@@ -22619,6 +22625,7 @@ DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,wide-youtube.l.google.com
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube-ui.l.google.com
 DOMAIN-SUFFIX,youtube.ae
@@ -22788,6 +22795,7 @@ DOMAIN-SUFFIX,youtubekids.com
 DOMAIN-SUFFIX,youtubemobilesupport.com
 DOMAIN-SUFFIX,yt.be
 DOMAIN-SUFFIX,ytimg.com
+
 DOMAIN,yt3.googleusercontent.com
 
 # Ads/tracking
@@ -23335,6 +23343,7 @@ DOMAIN-SUFFIX,doubleclick-cn.net
 DOMAIN-SUFFIX,doubleclick.cn
 DOMAIN-SUFFIX,doubleclick.com
 DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,doubleclick.ne.jp
 DOMAIN-SUFFIX,fcmatch.google.com
 DOMAIN-SUFFIX,google-analytics-cn.com
 DOMAIN-SUFFIX,google-analytics.com
