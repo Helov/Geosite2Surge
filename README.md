@@ -1432,6 +1432,7 @@ RULE-SET,https://raw.githubusercontent.com/Helov/Geosite2Surge/refs/heads/main/d
 | upai | https://raw.githubusercontent.com/Helov/Geosite2Surge/refs/heads/main/data/upai |
 | usersdrive | https://raw.githubusercontent.com/Helov/Geosite2Surge/refs/heads/main/data/usersdrive |
 | uu-chat | https://raw.githubusercontent.com/Helov/Geosite2Surge/refs/heads/main/data/uu-chat |
+| v2ex | https://raw.githubusercontent.com/Helov/Geosite2Surge/refs/heads/main/data/v2ex |
 | v2ray | https://raw.githubusercontent.com/Helov/Geosite2Surge/refs/heads/main/data/v2ray |
 | v8 | https://raw.githubusercontent.com/Helov/Geosite2Surge/refs/heads/main/data/v8 |
 | vancl | https://raw.githubusercontent.com/Helov/Geosite2Surge/refs/heads/main/data/vancl |
